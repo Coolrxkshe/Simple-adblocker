@@ -1,0 +1,5 @@
+.ad, .ads, .ad-banner, .advert, .advertisement,
+[id^="google_ads"], [class*="adsbygoogle"],
+iframe[src*="doubleclick.net"] {
+  display: none !important;
+}
